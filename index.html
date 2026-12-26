@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noor & Shagun — Indian Ceremony Invitation Templates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #111316;
+      --surface: #191c21;
+      --surface-2: #22262d;
+      --border: rgba(255, 255, 255, 0.09);
+      --gold: #dfb863;
+      --gold-soft: rgba(223, 184, 99, 0.16);
+      --emerald: #39a87a;
+      --saffron: #ea8e38;
+      --text: #f3f0ea;
+      --muted: #a5a8b0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Poppins', system-ui, sans-serif;
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 20px 28px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(17, 19, 22, 0.92);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(10px);
+    }
+
+    .brand h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 20px;
+      color: var(--gold);
+      letter-spacing: 1.8px;
+    }
+    .brand p { font-size: 12px; color: var(--muted); }
+
+    .filter-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tab {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .layout {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 24px 20px 60px;
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (max-width: 980px) {
+      .layout { grid-template-columns: 1fr; }
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .group-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      margin: 14px 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .group-label.muslim { color: #5ed0a1; }
+    .group-label.hindu { color: #f6a656; }
+    .group-label:first-child { margin-top: 0; }
+
+    .template-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .tpl-card {
+      display: grid;
+      grid-template-columns: 58px 1fr;
+      gap: 12px;
+      align-items: center;
+      padding: 8px;
+      border-radius: 12px;
+      background: var(--surface-2);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .tpl-card:hover { border-color: rgba(223, 184, 99, 0.45); }
+    .tpl-card.active {
+      border-color: var(--gold);
+      background: rgba(223, 184, 99, 0.1);
+    }
+
+    .tpl-thumb {
+      width: 58px;
+      height: 82px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+    }
+
+    .tpl-info h3 { font-size: 13px; font-weight: 600; color: var(--text); }
+    .tpl-info p { font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .tpl-tag {
+      display: inline-block;
+      margin-top: 5px;
+      font-size: 10px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--gold);
+    }
+
+    .workspace {
+      display: grid;
+      grid-template-columns: minmax(300px, 1fr) 460px;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (max-width: 1240px) {
+      .workspace { grid-template-columns: 1fr; }
+    }
+
+    .form-title {
+      font-family: 'Cinzel', serif;
+      font-size: 16px;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+    .form-sub { font-size: 12px; color: var(--muted); margin-bottom: 14px; }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .form-grid .full { grid-column: 1 / -1; }
+
+    label {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 9px 11px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 12.5px;
+    }
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .btn {
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, #ebd082 0%, #c19239 100%);
+      color: #1c1406;
+      border: none;
+      font-weight: 600;
+    }
+
+    .preview-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .preview-wrap iframe {
+      width: 100%;
+      height: 760px;
+      border: none;
+      border-radius: 12px;
+      background: #000;
+    }
+
+    .preview-hint {
+      font-size: 11px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>Noor & Shagun</h1>
+      <p>Indian Family Digital Invitations • Muslim Collection First → Hindu Collection</p>
+    </div>
+    <div class="filter-tabs" id="filters">
+      <button class="tab active" data-filter="all">All (10)</button>
+      <button class="tab" data-filter="muslim">Muslim Families (6)</button>
+      <button class="tab" data-filter="hindu">Hindu Families (4)</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="panel" id="template-sidebar"></aside>
+
+    <section class="workspace">
+      <div class="panel">
+        <h2 class="form-title" id="active-title">Customize Selected Card</h2>
+        <p class="form-sub">Details update the live preview immediately. Open standalone to print/save PDF or share the link.</p>
+
+        <div class="form-grid">
+          <div class="full">
+            <label for="f-arabic">Top Sacred / Cultural Line</label>
+            <input id="f-arabic" />
+          </div>
+          <div class="full">
+            <label for="f-blessing">Blessing Subtitle</label>
+            <input id="f-blessing" />
+          </div>
+          <div class="full">
+            <label for="f-host">Host / Family Invitation Line</label>
+            <input id="f-host" />
+          </div>
+          <div class="full">
+            <label for="f-eventType">Ceremony Title</label>
+            <input id="f-eventType" />
+          </div>
+          <div>
+            <label for="f-name1">Bride / Groom Name 1</label>
+            <input id="f-name1" />
+          </div>
+          <div>
+            <label for="f-name2">Bride / Groom Name 2</label>
+            <input id="f-name2" />
+          </div>
+          <div>
+            <label for="f-lineage1">Parents Line 1 (S/o or D/o)</label>
+            <input id="f-lineage1" />
+          </div>
+          <div>
+            <label for="f-lineage2">Parents Line 2 (S/o or D/o)</label>
+            <input id="f-lineage2" />
+          </div>
+          <div>
+            <label for="f-dateDisplay">Event Date (Display)</label>
+            <input id="f-dateDisplay" />
+          </div>
+          <div>
+            <label for="f-time">Timing</label>
+            <input id="f-time" />
+          </div>
+          <div>
+            <label for="f-venue">Venue Name</label>
+            <input id="f-venue" />
+          </div>
+          <div>
+            <label for="f-city">City &amp; State</label>
+            <input id="f-city" />
+          </div>
+          <div>
+            <label for="f-dressCode">Dress Code</label>
+            <input id="f-dressCode" />
+          </div>
+          <div>
+            <label for="f-whatsapp">RSVP WhatsApp Number</label>
+            <input id="f-whatsapp" placeholder="919876543210" />
+          </div>
+          <div class="full">
+            <label for="f-message">Quote / Personal Message</label>
+            <textarea id="f-message" rows="2"></textarea>
+          </div>
+          <div>
+            <label for="f-hashtag">Hashtag</label>
+            <input id="f-hashtag" />
+          </div>
+          <div>
+            <label for="f-mapUrl">Google Maps Link (Share URL)</label>
+            <input id="f-mapUrl" placeholder="https://maps.app.goo.gl/... or https://maps.google.com/?q=..." />
+          </div>
+          <div class="full">
+            <label for="f-venueNote">Venue Details / Hospitality Note (Parking, Halal Dining, Gate)</label>
+            <input id="f-venueNote" placeholder="e.g. Valet parking available at Gate 2. Dinner after Maghrib." />
+          </div>
+          <div class="full">
+            <label for="f-venueImg">Venue Picture (Editorial Templates)</label>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+              <input id="f-venueImg" style="flex:1; min-width:180px;" placeholder="../assets/palace-venue.jpg or https://.../venue.jpg" />
+              <label for="f-venueFile" class="btn" style="margin:0; cursor:pointer; white-space:nowrap;">Browse Photo</label>
+              <input id="f-venueFile" type="file" accept="image/*" style="display:none;" />
+              <button type="button" class="btn" id="btn-venue-clear" style="white-space:nowrap; display:none;">Reset</button>
+            </div>
+            <div id="venue-file-status" style="font-size:11px; color:var(--muted); margin-top:4px;">
+              Tip: Browse se koi bhi local venue photo choose karein — download karte waqt automatically HTML ke andar embed ho jayega!
+            </div>
+          </div>
+          <div class="full">
+            <label for="f-heroImg">Couple / Hero Illustration (Editorial Nikah Website)</label>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+              <input id="f-heroImg" style="flex:1; min-width:180px;" placeholder="../assets/muslim-couple-hero.jpg or https://.../couple.jpg" />
+              <label for="f-heroFile" class="btn" style="margin:0; cursor:pointer; white-space:nowrap;">Browse Photo</label>
+              <input id="f-heroFile" type="file" accept="image/*" style="display:none;" />
+              <button type="button" class="btn" id="btn-hero-clear" style="white-space:nowrap; display:none;">Reset</button>
+            </div>
+          </div>
+          <div class="full">
+            <label for="f-footer">Family Compliments / Footer</label>
+            <input id="f-footer" />
+          </div>
+          <div class="full">
+            <label for="f-audioUrl">Background Music File / URL (Editorial Templates)</label>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+              <input id="f-audioUrl" style="flex:1; min-width:180px;" placeholder="../assets/muslim-ambient.m4a or https://.../song.mp3" />
+              <label for="f-audioFile" class="btn" style="margin:0; cursor:pointer; white-space:nowrap;">Browse Audio</label>
+              <input id="f-audioFile" type="file" accept="audio/*,.mp3,.m4a,.wav,.ogg" style="display:none;" />
+              <button type="button" class="btn" id="btn-audio-clear" style="white-space:nowrap; display:none;">Reset</button>
+            </div>
+            <div id="audio-file-status" style="font-size:11px; color:var(--muted); margin-top:5px;">
+              Tip: Browse se koi bhi local MP3/M4A turant preview mein sun sakte hain. Client link ke liye file ko <code>assets/</code> folder mein rakhein.
+            </div>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn btn-gold" id="btn-apply">Update Live Preview</button>
+          <button class="btn" id="btn-download-client">Download Client index.html</button>
+          <a class="btn" id="btn-open" target="_blank" rel="noopener">Open Full Card / Print PDF</a>
+          <button class="btn" id="btn-copy-wa">Copy WhatsApp Text</button>
+          <button class="btn" id="btn-reset">Reset Sample</button>
+        </div>
+        <div id="export-status" style="font-size:11px; color:var(--muted); margin-top:8px;">
+          💡 Online share ke liye <strong>Download Client index.html</strong> dabayein, phir ek naye folder mein is <code>index.html</code> aur <code>assets/</code> ko rakh kar <strong>app.netlify.com/drop</strong> par drag-and-drop karein.
+        </div>
+      </div>
+
+      <div class="preview-wrap">
+        <iframe id="preview-frame" title="Live E-Card Preview"></iframe>
+        <div class="preview-hint">Scroll inside the card to preview the Countdown, Schedule, Quote, Google Maps &amp; WhatsApp RSVP modal.</div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const TEMPLATES = [
+      {
+        id: "muslim-editorial",
+        group: "muslim",
+        name: "Editorial Nikah Website ★",
+        subtitle: "Full Web Invite • Petals • RSVP",
+        tag: "Muslim • Flagship Web",
+        file: "templates/muslim-editorial-website.html",
+        thumb: "assets/muslim-couple-hero.jpg",
+        defaults: {
+          arabic: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          blessing: "In the name of Allah, the Most Gracious, the Most Merciful",
+          host: "invite you to celebrate the Nikah & Dawat-e-Walima of their Daughter",
+          eventType: "Nikah & Dawat-e-Walima",
+          name1: "Zainab Fatima",
+          lineage1: "Mr. Imran Ahmed & Mrs. Saba Ahmed",
+          name2: "Ayaan Khan",
+          lineage2: "S/o Mr. Farhan Khan & Mrs. Nasreen Begum",
+          brideFamily: "Mr. Imran Ahmed & Mrs. Saba Ahmed",
+          groomFamily: "Mr. Farhan Khan & Mrs. Nasreen Begum",
+          dateDisplay: "Sunday, 14 February 2027",
+          dateISO: "2027-02-14T18:30:00+05:30",
+          time: "6:30 PM Onwards",
+          venue: "Royal Nawabi Heritage Courtyard",
+          city: "Gomti Nagar Extension, Lucknow, Uttar Pradesh",
+          hashtag: "#AyaanWedsZainab",
+          message: "And He placed between you affection and mercy. Indeed in that are signs for a people who give thought.",
+          quoteRef: "Surah Ar-Rum • 30:21",
+          dressCode: "Royal Indian Formal",
+          mapUrl: "https://maps.google.com/?q=Lucknow",
+          whatsapp: "919876543210",
+          audioUrl: "../assets/bismillah-song.mp3",
+          footer: "No Boxed Gifts Please — Your Duas Are Our Greatest Blessing • Noor & Shagun"
+        }
+      },
+      {
+        id: "muslim-celestial",
+        group: "muslim",
+        name: "Layl & Noor Celestial ★",
+        subtitle: "Midnight Teal • Starlight • Doors",
+        tag: "Muslim • Artistic",
+        file: "templates/muslim-celestial-layl.html",
+        thumb: "assets/celestial-couple.jpg",
+        defaults: {
+          arabic: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          blessing: "In the Name of Allah, the Most Merciful, the Most Compassionate",
+          host: "Together with their families, warmly invite you under the twilight sky to celebrate their Nikah & Dawat-e-Walima.",
+          eventType: "Nikah & Dawat-e-Walima",
+          name1: "Mariam",
+          lineage1: "Mr. Salman Qureshi & Mrs. Farhana Qureshi",
+          name2: "Yusuf",
+          lineage2: "Mr. Adil Mirza & Mrs. Samina Mirza",
+          dateDisplay: "Sunday, 28 February 2027",
+          dateISO: "2027-02-28T19:00:00+05:30",
+          time: "7:00 PM Onwards",
+          venue: "Starlight Heritage Courtyard",
+          city: "Jubilee Hills, Hyderabad, Telangana",
+          hashtag: "#MariamAndYusuf",
+          message: "And of all things We created two mates, so that perhaps you will remember.",
+          quoteRef: "Surah Adh-Dhariyat • 51:49",
+          dressCode: "Midnight Teal, Ivory & Gold",
+          mapUrl: "https://maps.google.com/?q=Jubilee+Hills+Hyderabad",
+          whatsapp: "919876543210",
+          audioUrl: "../assets/muslim-ambient.m4a",
+          footer: "Your Duas Are Our Greatest Blessing • Noor & Shagun"
+        }
+      },
+      {
+        id: "muslim-garden",
+        group: "muslim",
+        name: "Chaar Bagh Botanical ★",
+        subtitle: "Sage & Terracotta • Ribbon Reveal",
+        tag: "Muslim • Modern Art",
+        file: "templates/muslim-garden-jannat.html",
+        thumb: "assets/garden-couple.jpg",
+        defaults: {
+          arabic: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          blessing: "In the name of Allah, the Most Gracious, the Most Merciful",
+          host: "Surrounded by blooming courtyards and the prayers of our loved ones, we joyfully invite you to witness the beginning of our forever.",
+          eventType: "Nikah & Dawat-e-Walima",
+          name1: "Hana",
+          lineage1: "Mrs. & Mr. Tariq Siddiqui",
+          name2: "Omar",
+          lineage2: "Mrs. & Mr. Nadeem Farooqui",
+          dateDisplay: "14 March 2027",
+          dateISO: "2027-03-14T17:00:00+05:30",
+          time: "5:00 PM Onwards",
+          venue: "Bagh-e-Noor Heritage Lawn",
+          city: "Civil Lines, Jaipur, Rajasthan",
+          hashtag: "#HanaAndOmar",
+          message: "And We created you in pairs — that you may find tranquility in one another.",
+          quoteRef: "Surah An-Naba • 78:8",
+          dressCode: "Sage, Linen & Dusty Terracotta",
+          mapUrl: "https://maps.google.com/?q=Civil+Lines+Jaipur",
+          whatsapp: "919876543210",
+          audioUrl: "../assets/muslim-ambient.m4a",
+          footer: "With Warm Compliments • Siddiqui & Farooqui Families • Noor & Shagun"
+        }
+      },
+      {
+        id: "muslim-emerald",
+        group: "muslim",
+        name: "Shahi Emerald Nikah",
+        subtitle: "Nikah & Dawat-e-Walima",
+        tag: "Muslim • Royal",
+        file: "templates/muslim-emerald-nikah.html",
+        thumb: "assets/muslim-emerald-bg.jpg",
+        defaults: {
+          arabic: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          blessing: "In the Name of Allah, the Most Gracious",
+          host: "Mrs. & Mr. Imran Ahmed solicit your gracious presence & duas at the",
+          eventType: "Nikah & Dawat-e-Walima",
+          name1: "Zainab Fatima",
+          lineage1: "D/o Mrs. & Mr. Imran Ahmed",
+          name2: "Ayaan Khan",
+          lineage2: "S/o Mrs. & Mr. Farhan Khan",
+          dateDisplay: "14 February 2027",
+          dateISO: "2027-02-14T18:30:00+05:30",
+          time: "Insha'Allah • 6:30 PM Onwards",
+          venue: "Royal Nawabi Banquet Lawn",
+          city: "Lucknow, Uttar Pradesh",
+          hashtag: "#AyaanWedsZainab",
+          message: "And He placed between you affection and mercy. Indeed in that are signs for a people who give thought.",
+          quoteRef: "Surah Ar-Rum • 30:21",
+          dressCode: "Traditional Festive / Emerald & Gold",
+          mapUrl: "https://maps.google.com/?q=Lucknow",
+          whatsapp: "919876543210",
+          footer: "With Best Compliments: Ahmed & Khan Families • Your Duas Are Our Greatest Blessing"
+        }
+      },
+      {
+        id: "muslim-ivory",
+        group: "muslim",
+        name: "Minimal Ivory Walima",
+        subtitle: "Islamic Geometric Arabesque",
+        tag: "Muslim • Minimal",
+        file: "templates/muslim-ivory-walima.html",
+        thumb: "assets/muslim-ivory-bg.jpg",
+        defaults: {
+          arabic: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          blessing: "With the Blessings of Allah (SWT)",
+          host: "Mrs. & Mr. Tariq Siddiqui cordially invite you to the",
+          eventType: "Dawat-e-Walima",
+          name1: "Hamza",
+          lineage1: "S/o Mrs. & Mr. Tariq Siddiqui",
+          name2: "Aisha",
+          lineage2: "D/o Mrs. & Mr. Nadeem Mirza",
+          dateDisplay: "21 March 2027",
+          dateISO: "2027-03-21T19:30:00+05:30",
+          time: "Insha'Allah • 7:30 PM Onwards",
+          venue: "The Ivory Pavilion, Grand Hyatt",
+          city: "New Delhi, India",
+          hashtag: "#HamzaAndAisha",
+          message: "And We created you in pairs.",
+          quoteRef: "Surah An-Naba • 78:8",
+          dressCode: "Ivory, Champagne & Elegant Ethnic",
+          mapUrl: "https://maps.google.com/?q=Grand+Hyatt+New+Delhi",
+          whatsapp: "919876543210",
+          footer: "With Warm Compliments: Siddiqui & Mirza Families"
+        }
+      },
+      {
+        id: "muslim-mehndi",
+        group: "muslim",
+        name: "Floral Rasm-e-Heena",
+        subtitle: "Mehndi, Dholki & Mangni",
+        tag: "Muslim • Floral",
+        file: "templates/muslim-mehndi-floral.html",
+        thumb: "assets/floral-pastel-bg.jpg",
+        defaults: {
+          arabic: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          blessing: "With Allah's Infinite Blessings",
+          host: "You are lovingly invited to join our celebration of",
+          eventType: "Rasm-e-Heena & Mangni",
+          name1: "Sana",
+          lineage1: "D/o Mrs. & Mr. Rashid Ansari",
+          name2: "Danish",
+          lineage2: "S/o Mrs. & Mr. Salman Sheikh",
+          dateDisplay: "10 April 2027",
+          dateISO: "2027-04-10T17:00:00+05:30",
+          time: "Insha'Allah • 5:00 PM Onwards",
+          venue: "The Rose Garden Courtyard",
+          city: "Hyderabad, Telangana",
+          hashtag: "#SanaAndDanish",
+          message: "An evening of henna, floral lights, folk melodies, and heartfelt duas as two families unite.",
+          dressCode: "Pastel Pink, Mint & Sage",
+          mapUrl: "https://maps.google.com/?q=Hyderabad",
+          whatsapp: "919876543210",
+          footer: "With Love & Compliments • Ansari & Sheikh Families"
+        }
+      },
+      {
+        id: "hindu-editorial",
+        group: "hindu",
+        name: "Editorial Vivah Website ★",
+        subtitle: "Full Web Invite • Petals • RSVP",
+        tag: "Hindu • Flagship Web",
+        file: "templates/hindu-editorial-website.html",
+        thumb: "assets/hindu-couple-hero.jpg",
+        defaults: {
+          arabic: "॥ श्री गणेशाय नमः ॥",
+          blessing: "With the blessings of Lord Ganesha & our beloved elders",
+          host: "cordially invite you to celebrate the Shubh Vivah of their beloved Son",
+          eventType: "Shubh Vivah",
+          name1: "Aarav Sharma",
+          lineage1: "Smt. Sunita & Shri Rajesh Sharma",
+          name2: "Ananya Kapoor",
+          lineage2: "D/o Smt. Kavita & Shri Vikram Kapoor",
+          groomFamily: "Smt. Sunita & Shri Rajesh Sharma",
+          brideFamily: "Smt. Kavita & Shri Vikram Kapoor",
+          dateDisplay: "Thursday, 18 February 2027",
+          dateISO: "2027-02-18T18:30:00+05:30",
+          time: "Baraat: 6:30 PM • Pheras: 8:30 PM",
+          venue: "City Palace Heritage Courtyard",
+          city: "Old City, Udaipur, Rajasthan",
+          hashtag: "#AaravWedsAnanya",
+          message: "May this sacred union be blessed with eternal love, prosperity, and harmony across seven lifetimes.",
+          quoteRef: "Mangalam Bhagwan Vishnu • Shubh Vivah",
+          dressCode: "Royal Indian Ethnic",
+          mapUrl: "https://maps.google.com/?q=City+Palace+Udaipur",
+          whatsapp: "919876543210",
+          audioUrl: "../assets/hindu-ambient.m4a",
+          footer: "Darshanabhilashi & Vineet: Sharma & Kapoor Families • Noor & Shagun"
+        }
+      },
+      {
+        id: "hindu-royal",
+        group: "hindu",
+        name: "Royal Burgundy Vivah",
+        subtitle: "Traditional Shubh Vivah",
+        tag: "Hindu • Royal",
+        file: "templates/hindu-royal-vivah.html",
+        thumb: "assets/royal-burgundy-bg.jpg",
+        defaults: {
+          arabic: "॥ श्री गणेशाय नमः ॥",
+          blessing: "With Blessings of Elders & Almighty",
+          host: "Smt. & Shri Rajesh Sharma cordially invite you and your family to the",
+          eventType: "Shubh Vivah",
+          name1: "Aarav",
+          lineage1: "S/o Smt. Sunita & Shri Rajesh Sharma",
+          name2: "Ananya",
+          lineage2: "D/o Smt. Kavita & Shri Vikram Kapoor",
+          dateDisplay: "18 February 2027",
+          dateISO: "2027-02-18T18:30:00+05:30",
+          time: "Baraat: 6:30 PM • Pheras: 8:30 PM",
+          venue: "City Palace Heritage Courtyard",
+          city: "Udaipur, Rajasthan",
+          hashtag: "#AaravWedsAnanya",
+          message: "May this sacred union be blessed with eternal love, prosperity, and harmony across seven lifetimes.",
+          quoteRef: "Mangalam Bhagwan Vishnu • Shubh Vivah",
+          dressCode: "Royal Indian Ethnic • Maroon & Gold",
+          mapUrl: "https://maps.google.com/?q=City+Palace+Udaipur",
+          whatsapp: "919876543210",
+          footer: "Darshanabhilashi & Vineet: Sharma & Kapoor Families"
+        }
+      },
+      {
+        id: "hindu-haldi",
+        group: "hindu",
+        name: "Marigold Haldi & Mehendi",
+        subtitle: "Genda Phool & Lotus",
+        tag: "Hindu • Haldi",
+        file: "templates/hindu-haldi-marigold.html",
+        thumb: "assets/hindu-haldi-bg.jpg",
+        defaults: {
+          arabic: "॥ शुभ हल्दी एवं मेहंदी ॥",
+          blessing: "Sunshine, Marigolds & Laughter",
+          host: "Join us for a joyful morning of turmeric, folk songs & blessings at the",
+          eventType: "Haldi & Mehendi",
+          name1: "Priya",
+          lineage1: "D/o Smt. Meena & Shri Sanjay Joshi",
+          name2: "Rohan",
+          lineage2: "S/o Smt. Rekha & Shri Anil Deshmukh",
+          dateDisplay: "27 February 2027",
+          dateISO: "2027-02-27T10:30:00+05:30",
+          time: "10:30 AM Onwards",
+          venue: "The Marigold Lawn & Courtyard",
+          city: "Jaipur, Rajasthan",
+          hashtag: "#PriyaKiHaldi #RoPriya",
+          message: "Dress in shades of sunshine yellow, wear your brightest smile, and come get drenched in Haldi & love!",
+          dressCode: "Yellow, Mustard & Floral Green",
+          mapUrl: "https://maps.google.com/?q=Jaipur",
+          whatsapp: "919876543210",
+          footer: "With Warm Love • Joshi & Deshmukh Families"
+        }
+      },
+      {
+        id: "hindu-sagai",
+        group: "hindu",
+        name: "Floral Pastel Sagai",
+        subtitle: "Roka & Ring Ceremony",
+        tag: "Hindu • Floral",
+        file: "templates/hindu-floral-sagai.html",
+        thumb: "assets/floral-pastel-bg.jpg",
+        defaults: {
+          arabic: "॥ शुभ सगाई एवं रोका ॥",
+          blessing: "With Blessings of Our Elders",
+          host: "Smt. & Shri Sanjay Verma lovingly invite you to the",
+          eventType: "Sagai & Ring Ceremony",
+          name1: "Riya",
+          lineage1: "D/o Smt. Poonam & Shri Sanjay Verma",
+          name2: "Kabir",
+          lineage2: "S/o Smt. Anjali & Shri Deepak Malhotra",
+          dateDisplay: "10 April 2027",
+          dateISO: "2027-04-10T17:00:00+05:30",
+          time: "5:00 PM Onwards",
+          venue: "The Rose Garden Courtyard",
+          city: "Bengaluru, Karnataka",
+          hashtag: "#RiyaAndKabir",
+          message: "Two souls, two families, one joyful promise. Come bless the couple over garden tea and twilight music.",
+          dressCode: "Soft Pastels & Florals",
+          mapUrl: "https://maps.google.com/?q=Bengaluru",
+          whatsapp: "919876543210",
+          footer: "With Best Compliments • Verma & Malhotra Families"
+        }
+      }
+    ];
+
+    const FIELD_IDS = [
+      "arabic", "blessing", "host", "eventType", "name1", "name2",
+      "lineage1", "lineage2", "dateDisplay", "time", "venue", "city",
+      "dressCode", "whatsapp", "message", "hashtag", "mapUrl",
+      "venueNote", "venueImg", "heroImg",
+      "footer", "audioUrl"
+    ];
+
+    let activeTpl = TEMPLATES[0];
+    let activeFilter = "all";
+    let customAudioBlobUrl = null;
+    let customAudioFileName = "";
+    let customVenueImgDataUrl = null;
+    let customHeroImgDataUrl = null;
+
+    function encodeData(obj) {
+      return btoa(unescape(encodeURIComponent(JSON.stringify(obj))));
+    }
+
+    function sendAudioToIframe(src, autoPlay = false) {
+      const frame = document.getElementById("preview-frame");
+      if (frame && frame.contentWindow && src) {
+        frame.contentWindow.postMessage({ type: "SET_AUDIO", src, autoPlay }, "*");
+      }
+    }
+
+    function sendImagesToIframe() {
+      const frame = document.getElementById("preview-frame");
+      if (!frame || !frame.contentWindow) return;
+      const payload = { type: "SET_IMAGES" };
+      if (customVenueImgDataUrl) payload.venueImg = customVenueImgDataUrl;
+      if (customHeroImgDataUrl) payload.heroImg = customHeroImgDataUrl;
+      if (payload.venueImg || payload.heroImg) frame.contentWindow.postMessage(payload, "*");
+    }
+
+    function readForm() {
+      const data = { ...activeTpl.defaults };
+      FIELD_IDS.forEach(id => {
+        const el = document.getElementById("f-" + id);
+        if (el && el.value !== "") data[id] = el.value;
+        else if (el && id !== "venueImg" && id !== "heroImg" && id !== "mapEmbedUrl") data[id] = "";
+      });
+      return data;
+    }
+
+    function fillForm(data) {
+      FIELD_IDS.forEach(id => {
+        const el = document.getElementById("f-" + id);
+        if (el) el.value = data[id] || "";
+      });
+    }
+
+    function updatePreview() {
+      const data = readForm();
+      const url = `${activeTpl.file}?data=${encodeURIComponent(encodeData(data))}`;
+      const frame = document.getElementById("preview-frame");
+      frame.src = url;
+      document.getElementById("btn-open").href = url;
+      frame.onload = () => {
+        if (customAudioBlobUrl) sendAudioToIframe(customAudioBlobUrl, false);
+        sendImagesToIframe();
+      };
+    }
+
+    function resetCustomAudio() {
+      if (customAudioBlobUrl && customAudioBlobUrl.startsWith("blob:")) {
+        URL.revokeObjectURL(customAudioBlobUrl);
+      }
+      customAudioBlobUrl = null;
+      customAudioFileName = "";
+      document.getElementById("f-audioFile").value = "";
+      document.getElementById("btn-audio-clear").style.display = "none";
+      document.getElementById("audio-file-status").innerHTML =
+        'Tip: Browse se koi bhi local MP3/M4A turant preview mein sun sakte hain. Client link ke liye file ko <code>assets/</code> folder mein rakhein.';
+    }
+
+    function resetCustomVenueImg() {
+      customVenueImgDataUrl = null;
+      document.getElementById("f-venueFile").value = "";
+      document.getElementById("btn-venue-clear").style.display = "none";
+      document.getElementById("venue-file-status").innerHTML =
+        'Tip: Browse se koi bhi local venue photo choose karein — download karte waqt automatically HTML ke andar embed ho jayega!';
+    }
+
+    function resetCustomHeroImg() {
+      customHeroImgDataUrl = null;
+      document.getElementById("f-heroFile").value = "";
+      document.getElementById("btn-hero-clear").style.display = "none";
+    }
+
+    function selectTemplate(tpl) {
+      activeTpl = tpl;
+      resetCustomAudio();
+      resetCustomVenueImg();
+      resetCustomHeroImg();
+      document.getElementById("active-title").textContent = `Customize: ${tpl.name}`;
+      fillForm(tpl.defaults);
+      renderSidebar();
+      updatePreview();
+    }
+
+    function renderSidebar() {
+      const sb = document.getElementById("template-sidebar");
+      const muslim = TEMPLATES.filter(t => t.group === "muslim");
+      const hindu = TEMPLATES.filter(t => t.group === "hindu");
+
+      const cardHTML = t => `
+        <div class="tpl-card ${t.id === activeTpl.id ? "active" : ""}" data-id="${t.id}">
+          <img class="tpl-thumb" src="${t.thumb}" alt="${t.name}" />
+          <div class="tpl-info">
+            <h3>${t.name}</h3>
+            <p>${t.subtitle}</p>
+            <span class="tpl-tag">${t.tag}</span>
+          </div>
+        </div>
+      `;
+
+      let html = "";
+      if (activeFilter === "all" || activeFilter === "muslim") {
+        html += `<div class="group-label muslim">● Muslim Families Collection</div><div class="template-grid">${muslim.map(cardHTML).join("")}</div>`;
+      }
+      if (activeFilter === "all" || activeFilter === "hindu") {
+        html += `<div class="group-label hindu">● Hindu Families Collection</div><div class="template-grid">${hindu.map(cardHTML).join("")}</div>`;
+      }
+      sb.innerHTML = html;
+
+      sb.querySelectorAll(".tpl-card").forEach(el => {
+        el.addEventListener("click", () => {
+          const found = TEMPLATES.find(t => t.id === el.dataset.id);
+          if (found) selectTemplate(found);
+        });
+      });
+    }
+
+    document.querySelectorAll("#filters .tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#filters .tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeFilter = btn.dataset.filter;
+        renderSidebar();
+      });
+    });
+
+    document.getElementById("btn-apply").addEventListener("click", updatePreview);
+    document.getElementById("btn-reset").addEventListener("click", () => selectTemplate(activeTpl));
+    document.getElementById("btn-copy-wa").addEventListener("click", () => {
+      const d = readForm();
+      const greet = activeTpl.group === "muslim" ? "Assalamu Alaikum!" : "Namaste!";
+      const text = `${greet}\n${d.arabic}\n${d.host}\n*${d.eventType}*\n*${d.name1}* & *${d.name2}*\n📅 ${d.dateDisplay} | ${d.time}\n📍 ${d.venue}, ${d.city}\nDress Code: ${d.dressCode}\n${d.hashtag}`;
+      navigator.clipboard?.writeText(text).then(() => alert("Formatted WhatsApp invitation text copied!"));
+    });
+
+    // Browse local audio file & attach live to preview iframe (works on both http:// and file://!)
+    // Does NOT overwrite f-audioUrl so Open Full Card / Export never breaks!
+    document.getElementById("f-audioFile").addEventListener("change", e => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      if (customAudioBlobUrl && customAudioBlobUrl.startsWith("blob:")) {
+        URL.revokeObjectURL(customAudioBlobUrl);
+      }
+      customAudioFileName = file.name;
+      document.getElementById("btn-audio-clear").style.display = "inline-flex";
+      document.getElementById("audio-file-status").innerHTML =
+        `✓ Preview music playing: <strong>${file.name}</strong> — Client ko online bhejne ke liye is song file ko <code>assets/</code> folder mein copy karke upar box mein <code>assets/${file.name}</code> likhein.`;
+
+      if (file.size <= 12 * 1024 * 1024) {
+        const reader = new FileReader();
+        reader.onload = ev => {
+          customAudioBlobUrl = ev.target.result;
+          sendAudioToIframe(customAudioBlobUrl, true);
+        };
+        reader.readAsDataURL(file);
+      } else {
+        customAudioBlobUrl = URL.createObjectURL(file);
+        sendAudioToIframe(customAudioBlobUrl, true);
+      }
+    });
+
+    // Browse local venue photo & hero photo (embedded into preview AND downloaded client HTML!)
+    document.getElementById("f-venueFile").addEventListener("change", e => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        customVenueImgDataUrl = ev.target.result;
+        document.getElementById("btn-venue-clear").style.display = "inline-flex";
+        document.getElementById("venue-file-status").innerHTML =
+          `✓ Venue photo attached: <strong>${file.name}</strong> (download karte waqt HTML mein auto-embed ho jayega!)`;
+        sendImagesToIframe();
+      };
+      reader.readAsDataURL(file);
+    });
+    document.getElementById("btn-venue-clear").addEventListener("click", () => {
+      resetCustomVenueImg();
+      updatePreview();
+    });
+
+    document.getElementById("f-heroFile").addEventListener("change", e => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        customHeroImgDataUrl = ev.target.result;
+        document.getElementById("btn-hero-clear").style.display = "inline-flex";
+        sendImagesToIframe();
+      };
+      reader.readAsDataURL(file);
+    });
+    document.getElementById("btn-hero-clear").addEventListener("click", () => {
+      resetCustomHeroImg();
+      updatePreview();
+    });
+
+    // 1-Click Download standalone client index.html with details + browsed photos baked in & assets/ paths fixed
+    document.getElementById("btn-download-client").addEventListener("click", async () => {
+      const statusEl = document.getElementById("export-status");
+      try {
+        const data = readForm();
+        if (data.audioUrl && data.audioUrl.startsWith("../assets/")) {
+          data.audioUrl = data.audioUrl.replace("../assets/", "assets/");
+        }
+        if (data.venueImg && data.venueImg.startsWith("../assets/")) {
+          data.venueImg = data.venueImg.replace("../assets/", "assets/");
+        }
+        if (data.heroImg && data.heroImg.startsWith("../assets/")) {
+          data.heroImg = data.heroImg.replace("../assets/", "assets/");
+        }
+        if (customVenueImgDataUrl) data.venueImg = customVenueImgDataUrl;
+        if (customHeroImgDataUrl) data.heroImg = customHeroImgDataUrl;
+        const res = await fetch(activeTpl.file);
+        if (!res.ok) throw new Error("Template load failed");
+        let html = await res.text();
+        // Fix relative asset paths so index.html works at the root of a Netlify/Cloudflare folder
+        html = html.replaceAll("../assets/", "assets/");
+        // Inject client config override right after loadInvite() / loadInviteData()
+        const injectScript = `<script>window.__CLIENT_DATA__ = ${JSON.stringify(data)};<\/script>`;
+        html = html.replace(
+          /const (INV|INVITE) = (loadInvite|loadInviteData)\(\);/,
+          (_, v, fn) => `const ${v} = { ...${fn}(), ...(window.__CLIENT_DATA__ || {}) };`
+        );
+        html = html.replace("</head>", `${injectScript}\n</head>`);
+        const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "index.html";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+        statusEl.innerHTML = `✅ <strong>index.html</strong> download ho gaya (custom venue photo & Google Maps link saved!). Ab isse folder mein <code>assets/</code> ke saath rakhein aur <strong>app.netlify.com/drop</strong> par drag-and-drop karein.`;
+      } catch (err) {
+        statusEl.innerHTML = `⚠️ Direct download ke liye Studio ko live server (<code>http://127.0.0.1:8765/</code>) par kholein, ya Desktop ke ready folders use karein.`;
+      }
+    });
+
+    document.getElementById("btn-audio-clear").addEventListener("click", () => {
+      resetCustomAudio();
+      document.getElementById("f-audioUrl").value = activeTpl.defaults.audioUrl || "";
+      sendAudioToIframe(activeTpl.defaults.audioUrl || "", false);
+    });
+
+    // Live debounced update on typing
+    let timer;
+    FIELD_IDS.forEach(id => {
+      document.getElementById("f-" + id).addEventListener("input", () => {
+        if (id === "audioUrl" && customAudioBlobUrl) resetCustomAudio();
+        clearTimeout(timer);
+        timer = setTimeout(updatePreview, 550);
+      });
+    });
+
+    selectTemplate(TEMPLATES[0]);
+  </script>
+</body>
+</html>
